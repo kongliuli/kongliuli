@@ -9,6 +9,8 @@
 
 </div>
 
+我已入驻[爱发电](https://afdian.com/a/dosmosR)，欢迎支持我的开源工具开发。
+
 ## 精选项目
 
 ### [NetPulse](https://github.com/kongliuli/NetPulse)
